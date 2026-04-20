@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- 문서 언어를 한국어로 지정 -->
+<html lang="ko">
+  <head>
+    <!-- 문자 인코딩 설정 -->
+    <meta charset="UTF-8" />
+    <!-- 모바일 반응형 뷰포트 설정 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 브라우저 탭 제목 -->
+    <title>Digital Signage App</title>
+    <!-- 메인 스타일시트 로드 -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 사이니지 메인 영역 -->
+    <main class="signage-app">
+      <!-- 상단 헤더: 브랜드 + 시계 -->
+      <header class="top-bar">
+        <!-- 브랜드 영역 -->
+        <div class="brand">
+          <!-- 상태 점(디자인 요소) -->
+          <span class="brand-dot"></span>
+          <!-- 브랜드 텍스트 -->
+          <h1>SMART SIGNAGE</h1>
+        </div>
+        <!-- 날짜/시간 표시 영역 -->
+        <div class="clock-wrap">
+          <!-- 현재 날짜 -->
+          <p id="current-date">0000-00-00</p>
+          <!-- 현재 시간 -->
+          <p id="current-time">00:00:00</p>
+        </div>
+      </header>
+
+      <!-- 슬라이드가 렌더링되는 본문 영역 -->
+      <section id="slide-container" class="slide-container" aria-live="polite">
+        <!-- JS로 슬라이드가 렌더링됩니다 -->
+      </section>
+
+      <!-- 하단 공지 티커 영역 -->
+      <footer class="ticker">
+        <!-- 티커 문구가 동적으로 주입되는 요소 -->
+        <p id="ticker-text"></p>
+      </footer>
+    </main>
+
+    <!-- 슬라이드 제어 버튼 영역 -->
+    <div class="controls">
+      <!-- 이전 슬라이드 버튼 -->
+      <button id="prev-btn" type="button">이전</button>
+      <!-- 재생/일시정지 토글 버튼 -->
+      <button id="pause-btn" type="button">일시정지</button>
+      <!-- 다음 슬라이드 버튼 -->
+      <button id="next-btn" type="button">다음</button>
+      <!-- 브라우저 전체화면 토글 버튼 -->
+      <button id="fullscreen-btn" type="button">전체화면</button>
+    </div>
+
+    <!-- 메인 스크립트 로드 -->
+    <script src="script.js"></script>
+  </body>
+</html>
